@@ -158,8 +158,8 @@ nav a:hover {
 
 .introduction {
   padding-block: 46px 58px;
-  font-family: var(--sans);
-  font-size: 1.08rem;
+  font-family: var(--serif);
+  font-size: 1.02rem;
 }
 
 .introduction p {
@@ -188,6 +188,17 @@ nav a:hover {
 
 .references a {
   white-space: nowrap;
+}
+
+/* reference names read as part of the introduction: same ink, light underline */
+.introduction .references a {
+  color: var(--ink);
+  text-decoration-color: #b3b3b3;
+}
+
+.introduction .references a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
 }
 
 .references-separator {
